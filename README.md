@@ -1,5 +1,5 @@
 # Abdelrahman Ahmed — Portfolio
 
-Personal portfolio of Abdelrahman Ahmed, Junior .NET Full Stack Developer.
+Personal portfolio 
 
-Built with HTML, CSS, and JavaScript. Deployed with Vercel.
+.
